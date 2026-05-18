@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UnityProject\\Luna\u0027s Fantasy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|e:\\unityproject\\luna\u0027s fantasy\\assets\\scripts\\npcdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\npcdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|e:\\unityproject\\luna\u0027s fantasy\\assets\\scripts\\lunacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\lunacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|e:\\unityproject\\luna\u0027s fantasy\\assets\\scripts\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|e:\\unityproject\\luna\u0027s fantasy\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|e:\\unityproject\\luna\u0027s fantasy\\assets\\scripts\\potion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\potion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|e:\\unityproject\\luna\u0027s fantasy\\assets\\scripts\\candle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\candle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|e:\\unityproject\\luna\u0027s fantasy\\assets\\scripts\\battlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\battlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|e:\\unityproject\\luna\u0027s fantasy\\assets\\scripts\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96DBACC9-1D0D-7302-6806-709A21A0EF59}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Potion.cs",
+              "DocumentMoniker": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\Potion.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Potion.cs",
+              "ToolTip": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\Potion.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Potion.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T03:31:11.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BattleController.cs",
+              "DocumentMoniker": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\BattleController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BattleController.cs",
+              "ToolTip": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\BattleController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BattleController.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAJ4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T02:58:43.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EnemyController.cs",
+              "DocumentMoniker": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\EnemyController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyController.cs",
+              "ToolTip": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\EnemyController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAQwE4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T02:58:20.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Candle.cs",
+              "DocumentMoniker": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\Candle.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Candle.cs",
+              "ToolTip": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\Candle.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Candle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T02:55:53.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NPCDialog.cs",
+              "DocumentMoniker": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\NPCDialog.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NPCDialog.cs",
+              "ToolTip": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\NPCDialog.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NPCDialog.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAAAIUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T02:54:42.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LunaController.cs",
+              "DocumentMoniker": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\LunaController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LunaController.cs",
+              "ToolTip": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\LunaController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LunaController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T02:50:06.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAA8wHwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T02:49:47.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\Dog.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Dog.cs",
+              "ToolTip": "E:\\UnityProject\\Luna\u0027s Fantasy\\Assets\\Scripts\\Dog.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Dog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T02:41:23.016Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
